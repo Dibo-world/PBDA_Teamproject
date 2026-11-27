@@ -1,0 +1,42 @@
+{
+  "dataset": "retailrocket",
+  "experiment_phase": "base",
+  "k_core": 3,
+  "split_configs": [
+    "80-10-10",
+    "70-10-20"
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "retrieve": {
+    "factors": 128,
+    "als_iterations": 256,
+    "bpr_epochs": 128,
+    "bpr_min_epochs": 20,
+    "bpr_patience": 10,
+    "bpr_batch_size": 65536,
+    "bpr_negative_sampler": "popularity"
+  },
+  "rank": {
+    "embedding_dim": 64,
+    "layers": 3,
+    "edge_dropout": 0.1,
+    "learning_rate": 0.001,
+    "batch_size": 8192,
+    "max_epochs": 200,
+    "min_epochs": 20,
+    "patience": 30
+  },
+  "inventory": {
+    "test_gamma": 1.5,
+    "validation_gammas": [
+      0.5,
+      1.0,
+      1.5,
+      2.0
+    ]
+  }
+}
